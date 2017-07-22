@@ -4,7 +4,7 @@ At the start of my previous coop a coworker got me interested in trading Bitcoin
 
 Due to the nature of these assets and how they are traded, you will often have coins spread over different wallets and exchanges. It can be challenging when you want to get a clear picture of the state of your crypto-asset portfolio and its progress over time. Each exchange can give you a snapshot of your history on that exchange, but most people have accounts on multiple exchanges, and have assets in different wallets.
 
-I aim to make an application that is cross platform, and mobile friendly for tracking crypto-asset portfolios with integrated social features, and news updates.
+I aim to make an application that is cross platform, and mobile friendly for tracking crypto-asset portfolios with integrated social features, and news updates. I will do this using the [coinmarketcap](coinmarketcap.com) API. (possibly additional APIs as I add features, and I may even use the exchange APIs for something.)
 
 ----
 
