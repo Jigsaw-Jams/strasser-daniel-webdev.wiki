@@ -1,3 +1,3 @@
-Still working on getting users, and their relationships, up and going.
+Prototype requirements can be seen in final product.
 
 http://cointrac.herokuapp.com/#!/
